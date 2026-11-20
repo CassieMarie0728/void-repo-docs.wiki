@@ -36,7 +36,7 @@ This diagram connects user-facing concepts to code and build entities named in t
 
 ### System Components and Code Entities
 
-[Flowchart Diagram]
+<img width="502" height="475" alt="image" src="https://github.com/user-attachments/assets/39cfb287-72bb-41de-bd8c-6f125e4ed861" />
 
 Sources: [docs/README.md56-68](https://github.com/CassieMarie0728/void-repo-docs/blob/cd0fc0c4/docs/README.md?plain=1#L56-L68)[package.json6-22](https://github.com/CassieMarie0728/void-repo-docs/blob/cd0fc0c4/package.json#L6-L22)
 
