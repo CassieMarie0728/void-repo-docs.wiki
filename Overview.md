@@ -44,7 +44,7 @@ Sources: [docs/README.md56-68](https://github.com/CassieMarie0728/void-repo-docs
 
 VOID’s document catalog includes legal and community-facing document types. The names below associate those user-facing categories with the repository’s documented product description; the available source does not map each type to an individual implementation symbol.
 
-[Flowchart Diagram]
+<img width="449" height="468" alt="image" src="https://github.com/user-attachments/assets/3696e4fd-2332-48cb-84c5-9ca12daa81dd" />
 
 Sources: [README.md31-41](https://github.com/CassieMarie0728/void-repo-docs/blob/cd0fc0c4/README.md?plain=1#L31-L41)
 
