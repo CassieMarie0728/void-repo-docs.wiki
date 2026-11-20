@@ -144,7 +144,7 @@ This diagram connects environment configuration and npm commands to the code ent
 
 **Diagram: Environment variables and build/run flow**
 
-[![](chrome-extension://annlhfjgbkfmbbejkbdpgbmpbcjnehbb/images/saveicon.png) Save]()[]()
+<img width="962" height="245" alt="image" src="https://github.com/user-attachments/assets/483c99fc-936e-4f1a-9b3a-65a2076d4a63" />
 
 Sources: `package.json:6-10`, `package.json:20-23`, `.env.example:1-25`, `server/ai.ts:26-41`, `src/api.ts:1-5`, `vite.config.ts:6-10`
 
@@ -168,7 +168,7 @@ The environment template names the settings, while the AI routing module and cli
 
 **Diagram: Environment variables mapped to consumers**
 
-[![](chrome-extension://annlhfjgbkfmbbejkbdpgbmpbcjnehbb/images/saveicon.png) Save]()[]()
+<img width="1037" height="306" alt="image" src="https://github.com/user-attachments/assets/009e39ea-73cc-4c3c-a7fc-51516487c04e" />
 
 Sources: `.env.example:1-25`, `server/ai.ts:26-49`, `src/api.ts:1-5`, `src/api.ts:22-34`
 
