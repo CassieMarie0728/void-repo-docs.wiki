@@ -1,5 +1,3 @@
-# Overview
-
 Relevant source files
 
 - [.idx/dev.nix](https://github.com/CassieMarie0728/void-repo-docs/blob/cd0fc0c4/.idx/dev.nix)
